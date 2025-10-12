@@ -1,51 +1,243 @@
-*{
-  margin: 0%;
+/* Reset & font */
+* {
+  margin: 0;
   padding: 0;
-
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
 }
-.main{
+
+body {
   width: 100%;
   background: url(bg.jpg);
   background-position: center;
   background-size: cover;
   height: 100vh;
   position: relative;
-  font-family: sans-serif;
+  font-family: 'Arial', sans-serif;
+  padding-top: 100px;
 }
-.navbar{
-  width: 86%;
-  display: flex;
-  margin: auto;
-  padding: 15px 0;
-  align-items: center;
-  justify-content: space-between;
-}
-.navbar .logo{
-  width: 160px;
-  cursor: pointer;
-  margin-top: -3%;
-  margin-left: -2%;
-}
-ul{
-  margin-top: -4%;
-}
-ul li{
-  list-style: none;
-  display: inline-block;
-  padding: 10px 16px;
 
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
 }
-ul li a{
-  font-size: 16px;
+.logo img {
+  width: 160px;
+  height: auto;
+  cursor: pointer;
+  position: fixed;
+}
+.logo{
+  display: block;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  position: static;
+}
+
+nav ul li a {
+ font-size: 16px;
   font-weight: bold;
   text-decoration: none;
   color: white;
   margin-top: -3%;
   transition: .4s ease;
-  
-
+  font-family: 'Arial', sans-serif;
 }
 
-ul li a:hover{
-  color:#f15e5e ;
+nav ul li a:hover {
+  color: #f15e5e;
+}
+
+h1 {
+  font-size: 2em;
+  letter-spacing: 2px;
+  color: #ffffff; /* white */
+  text-align: center;
+}
+
+#about{
+  padding-left: 200px; 
+  padding-top: 100px;
+  color: none;
+  background-color: none;
+  position: absolute;
+  top: 35%;
+  left: 50%;
+}
+#about h1 {
+  color: white;         
+  font-size: 3em;
+  font-weight: bold;
+  text-align: left;    
+  margin-bottom: 20px;
+  font-family: 'Arial', sans-serif;
+}
+#index h1{
+  font-size: 2em;
+  letter-spacing: 2px;
+  color: #ffffff; /* white */
+  text-align: center;
+}
+#about p{
+  font-family:'Arial', sans-serif;
+  width: fit-content;
+  font-weight: bold;
+  font-size: 1em;
+  color: white;
+  text-align: center;
+}
+#skills {
+  padding-left: 200px; 
+  padding-top: 100px;
+  color: none;
+  background-color: none;
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  
+}
+#skills h2{
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  font-size: 2em;
+  font-weight: bold;
+  text-align: center;
+  position: relative;
+}
+.skills-section{
+  padding:  60px 20px;
+  padding-top: 120px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+.skills-section h2{
+  font-size: 36px;
+  color: white;
+  margin-bottom: 40px;
+}
+.skills-category{
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  text-align: left;
+}
+.skills-category h3{
+  color: #ffbb00;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+.skills-category ul{
+  list-style-type: none;
+  padding-left: 20px;
+}
+.skills-category ul li{
+  margin-bottom: 8px;
+  padding-left: 10px;
+  position: relative;
+  color: white;
+}
+.skills-category ul li::before{
+  position: absolute;
+  left: 0;
+}
+.contact-section {
+  padding: 60px 20px;
+  max-width: 600px;
+  margin: auto;
+  color: #ffffff;
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #00ffd5;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #ffbb00;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 16px;
+  outline: none;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #ccc;
+}
+
+button {
+  padding: 12px;
+  background-color: #00ffd5;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #00c4a7;
+}
+.contact-details{
+  margin: 20px 0;
+  font-size: 18px;
+  line-height: 1.6;
+}
+.contact-details a {
+  color: #00ffd5;
+  text-decoration: none;
+
+}
+.contact-details a:hover{
+  text-decoration: underline;
+}
+.resume-download{
+  margin-top: 30px;
+}
+.download-btn{
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #ffbb00;
+  color: #000;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
 }
